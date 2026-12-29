@@ -20,6 +20,7 @@ experience and contact details.
 
 - [Tarz Studio](https://tarz.online/): embroidery software
 - [ReelForge](https://terminaldz.github.io/vidcreat/): open-source video editor
+- [Mountain of Lost Things](https://terminaldz.itch.io/mountain-of-lost-things): calm 3D game, free, for the browser and Android
 
 ## Contact
 
