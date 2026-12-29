@@ -1,0 +1,21 @@
+{
+ "name": "Idriss Boukmouche",
+ "short_name": "Idriss Boukmouche",
+ "start_url": "/",
+ "scope": "/",
+ "display": "browser",
+ "background_color": "#ffffff",
+ "theme_color": "#ffd028",
+ "icons": [
+  {
+   "src": "/favicon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  },
+  {
+   "src": "/apple-touch-icon.png",
+   "sizes": "180x180",
+   "type": "image/png"
+  }
+ ]
+}

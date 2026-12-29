@@ -1,0 +1,29 @@
+# Idriss Boukmouche
+
+> Backend-focused full-stack engineer based in Algeria, building software since
+> 2019: payment, eSIM and travel booking systems with NestJS, Laravel, gRPC and
+> PostgreSQL. Open to full-time roles and freelance projects, remote or with
+> relocation. Also known online as TerminalDZ, and in Arabic as إدريس بوكموش.
+
+The site is one page in three languages: six systems, own products, open source,
+experience and contact details.
+
+## Pages
+
+- [English](https://terminaldz.github.io/): the whole site in English
+- [Français](https://terminaldz.github.io/fr/): the same page in French
+- [العربية](https://terminaldz.github.io/ar/): the same page in Arabic
+- [CV in English](https://terminaldz.github.io/cv/Idriss-Boukmouche-CV.pdf): PDF, two pages
+- [CV in French](https://terminaldz.github.io/cv/Idriss-Boukmouche-CV-FR.pdf): PDF, two pages
+
+## Products
+
+- [Tarz Studio](https://tarz.online/): embroidery software
+- [ReelForge](https://terminaldz.github.io/vidcreat/): open-source video editor
+
+## Contact
+
+- [LinkedIn](https://www.linkedin.com/in/idriss-boukmouche/)
+- [GitHub](https://github.com/TerminalDZ)
+- Email: boukemoucheidriss@gmail.com
+- Phone: +213 558 60 11 24
